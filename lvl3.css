@@ -1,0 +1,97 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    padding: 50px;
+    width: 100vw;
+    height: 100vh;
+    background-color: rgb(163, 2, 2);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+.main {
+    width: 60%;
+    height: 90%;
+    background-color: white;
+    border: solid 3px black;
+    border-radius: 5px;
+    display: block;
+    box-shadow: 0px 3px 10px black;
+}
+
+.warning {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.warning > h1 {
+    font-size: 50px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: red;
+}
+
+.infect {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 10px;
+}
+
+.infect > h3 {
+    font-size: 30px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(214, 0, 0);
+}
+
+.describe {
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: center;
+}
+
+.describe > p {
+    font-size: 16px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.call {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+.call > p {
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(175, 4, 4);
+    font-size: 18px;
+}
+
+.call > h2 {
+    color: rgb(2, 173, 22);
+    font-size: 25px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.scan {
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.scan > button {
+    border: 2px solid rgb(2, 173, 22);
+    border-radius: 5px;
+    width: 200px;
+    height: 50px;
+    background-color: rgb(0, 205, 0);
+    color: white;
+    cursor: pointer;
+    box-shadow: 0px 3px 10px gray;
+}
